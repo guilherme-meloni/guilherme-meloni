@@ -74,6 +74,20 @@ Construo de backends em Node/TypeScript a apps desktop em Rust, sempre com esté
 
 ---
 
+## `~/cursos`
+
+**Escola Virtual Gov (EV.G)**
+- GitHub Copilot — 8h
+- IA: Aplicações no Governo Federal — 8h
+- Introdução à LGPD — 10h
+
+**Aprenda Mais · MEC**
+- Manutenção de Computadores — 20h
+
+📜 Registro completo, com o que está em andamento: **[Certificados](https://github.com/guilherme-meloni/Certificados)**
+
+---
+
 ## `~/bonsai`
 
 <div align="center">
